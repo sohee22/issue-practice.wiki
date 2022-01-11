@@ -2,7 +2,6 @@
 
 ## Usecase
 
-![]()
 ## Storyboard
 
 ## Design Prototype
